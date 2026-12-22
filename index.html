@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mainiti Café · Mogi das Cruzes</title>
+<meta name="description" content="Café, choux, bolo e empada no Centro de Mogi das Cruzes. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#2a1c15;--esp2:#1b100b;--ind:#1f3a5f;--ind2:#16294a;--car:#c99863;--carE:#7a4a1c;--mor:#c8323f;--cre:#fbf5ea;--azl:#dfe7f2;--s:clamp(56px,9vw,104px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;background:var(--cre);color:var(--esp)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Shippori Mincho",serif;line-height:1.08;font-weight:800}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.rot{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;border:2px solid var(--esp);background:var(--mor);color:#fff;border-color:var(--mor);border-radius:4px}
+.btn.v{background:transparent;color:inherit;border-color:currentColor}
+/* topo */
+.top{background:var(--esp);color:var(--cre);display:grid;grid-template-columns:minmax(0,1fr)}
+.top .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.top .tx{padding:36px 20px 56px}
+.top .rot{color:var(--car)}
+.top h1{font-size:clamp(46px,13vw,104px);color:var(--cre)}
+.top h1 em{font-style:normal;color:var(--car)}
+.top p{margin:18px 0 28px;max-width:34ch;font-size:19px}
+.top .bs{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(100svh,820px);align-items:stretch}
+.top .tx{padding:72px 48px 72px max(24px,calc((100vw - 1180px)/2));align-self:center}
+.top .foto{order:2}.top .foto img{height:100%;aspect-ratio:auto}}
+/* faixa */
+.faixa{background:var(--ind);color:#fff;padding:22px 0;border-top:4px solid var(--car)}
+.faixa .w{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;justify-content:space-between}
+.faixa b{font:800 34px "Shippori Mincho",serif;color:var(--car);margin-right:8px}
+.faixa span{font-size:16px}
+/* vitrine */
+.vit{padding:var(--s) 0}
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,6vw,60px);margin-bottom:12px}
+.vit .sub{max-width:48ch;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}
+.card{background:#fff;border:2px solid var(--ind);box-shadow:8px 8px 0 var(--ind);padding:12px 12px 22px;display:flex;flex-direction:column;min-width:0}
+.card .pic img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.card h3{font-size:26px;margin:18px 8px 6px;color:var(--ind)}
+.card p{margin:0 8px 18px;font-size:16px;flex:1}
+.peca{margin:0 8px;min-height:48px;display:flex;align-items:center;justify-content:center;background:var(--ind);color:#fff;text-decoration:none;font-weight:700;border-radius:4px}
+/* casa */
+.casa{background:var(--esp2);color:var(--cre);padding:var(--s) 0}
+.casa .w{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:900px){.casa .w{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.casa .rot{color:var(--car)}
+.casa h2{font-size:clamp(34px,6vw,58px);margin-bottom:16px}
+.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--car)}
+.casa ul{list-style:none;padding:0;margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.casa li{border:1.5px solid var(--car);color:var(--car);padding:6px 14px;font-weight:500;font-size:15px}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.dois img{width:100%;aspect-ratio:1/1;object-fit:cover}
+/* frase */
+.fr{background:var(--car);padding:var(--s) 0}
+.fr p{font:800 clamp(30px,6.4vw,66px)/1.12 "Shippori Mincho",serif;color:var(--esp2);max-width:20ch}
+.fr small{display:block;margin-top:22px;font-size:15px;font-weight:700;color:var(--esp2)}
+/* galeria */
+.gal{background:var(--azl);padding:var(--s) 0}
+.gal .g{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal .g img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.gal .g .l{grid-column:1/-1}.gal .g .l img{aspect-ratio:16/9}
+@media(min-width:900px){.gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .g .l{grid-column:span 2}.gal .g .l img{aspect-ratio:auto}}
+.gal h2{color:var(--ind2);margin-bottom:28px}
+/* depoimentos */
+.dep{background:var(--ind);color:#fff;padding:var(--s) 0}
+.dep h2{color:#fff}.dep .rot{color:var(--car)}
+.dep .g{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:30px}
+@media(min-width:900px){.dep .g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dep figure{background:var(--cre);color:var(--esp);padding:26px 24px;border-top:6px solid var(--mor)}
+.dep blockquote{font-size:17px;margin-bottom:16px}
+.dep figcaption{font-weight:700;font-size:15px}
+.dep .st{color:var(--mor);letter-spacing:.15em;font-size:18px;margin-bottom:10px}
+/* pedido */
+.ped{padding:var(--s) 0}
+.ped form{max-width:720px;margin-top:26px;background:#fff;border:2px solid var(--esp);padding:26px 22px;box-shadow:8px 8px 0 var(--car)}
+.ped fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.ped legend{font:800 24px "Shippori Mincho",serif;margin-bottom:12px}
+.ped label{font-weight:500}
+.ped fieldset label{border:2px solid var(--esp);padding:10px 18px;display:flex;align-items:center}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--esp);color:var(--cre)}
+.ped label:has(:focus-visible){outline:3px solid var(--mor);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--esp);padding:0 14px;margin:8px 0 18px;font-family:inherit;background:var(--cre);color:var(--esp)}
+.ped [data-msg]{background:var(--cre);border-left:5px solid var(--mor);padding:14px 16px;margin-bottom:20px;font-size:16px}
+.ped .btn{width:100%}
+/* duvidas */
+.duv{background:#f3e8d3;padding:var(--s) 0}
+.duv .l{max-width:820px;margin-top:26px}
+details{border-top:2px solid var(--esp)}details:last-child{border-bottom:2px solid var(--esp)}
+summary{font:800 21px "Shippori Mincho",serif;padding:14px 0}
+details p{padding:0 0 20px;max-width:62ch}
+/* horario */
+.hor{background:var(--esp);color:var(--cre);padding:var(--s) 0 calc(var(--s) + 72px)}
+.hor .rot{color:var(--car)}
+.hor .w{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hor .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hor dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin-top:20px}
+.hor dt{color:var(--car);font-weight:700}
+.hor address{font-style:normal;margin:20px 0 24px;font-size:19px}
+.hor .btn.v{color:var(--cre)}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:280px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="foto"><img src="img/flow-choux.jpg" alt="Dois choux de creme com morango no prato azul e branco" width="1600" height="1200" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0">Café e confeitaria · Mogi das Cruzes</p>
+  <h1 data-abre="1">Mainiti <em>Café</em></h1>
+  <p data-abre="2">Choux de creme, bolo de morango, empada e café, no Centro de Mogi das Cruzes.</p>
+  <div class="bs" data-abre="3" data-cta-topo>
+   <a data-btn class="btn" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+   <a data-btn class="btn v" href="#vitrine">Ver a vitrine</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><div class="w"><div><b>4,7</b><span>nota no Google</span></div><span>463 avaliações de clientes</span><span>R. Júlio Prestes, 254 · Centro</span></div></div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot" style="color:var(--mor)">Da vitrine</p>
+ <h2>O que a gente mostra aqui</h2>
+ <p class="sub">Escolha o que quer e peça direto no WhatsApp. Os valores e o que tem hoje a casa responde na conversa.</p>
+ <div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/choux.jpg" alt="Choux de creme" width="1100" height="900" loading="lazy"></div><h3>Choux de creme</h3><p>Choux com creme e um morango no topo. Uma avaliação fala da casquinha crocante e de muito recheio.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Choux%20de%20creme.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/pistache.jpg" alt="Choux de pistache" width="1100" height="900" loading="lazy"></div><h3>Choux de pistache</h3><p>Choux com pó verde por cima, no prato azul e branco. Uma cliente conta que o sabor do pistache é bem presente.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Choux%20de%20pistache.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/choc.jpg" alt="Choux com chocolate" width="1100" height="900" loading="lazy"></div><h3>Choux com chocolate</h3><p>Choux com chantilly e raspas de chocolate por cima, servido no prato azul e branco.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Choux%20com%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo de morango" width="1100" height="900" loading="lazy"></div><h3>Bolo de morango</h3><p>Bolo branco com chantilly, morangos, carambola e choux no topo.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20de%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/empada.jpg" alt="Empada de frango" width="1100" height="900" loading="lazy"></div><h3>Empada de frango</h3><p>Empada dourada. Nas avaliações: frango macio e bem temperado.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Empada%20de%20frango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/cafe.jpg" alt="Café com leite" width="1100" height="900" loading="lazy"></div><h3>Café com leite</h3><p>Café servido em xícara com arte no leite.</p><a data-btn class="peca" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20leite.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></article></div>
+</div></section>
+
+<section class="casa"><div class="w">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Mainiti Café com a placa do logo" width="1400" height="1050" loading="lazy"></div></div>
+ <div>
+  <p class="rot">A casa</p>
+  <h2>Procure a xícara na placa</h2>
+  <p>O Mainiti fica na Rua Júlio Prestes, 254, no Centro. A fachada é marrom escura, com a placa branca do logo da xícara e vitrine de vidro.</p>
+  <ul><li>Café</li><li>Choux</li><li>Bolos</li><li>Empada</li></ul>
+  <div class="dois"><img src="img/flow-bolo.jpg" alt="Bolo de morango ao lado de uma xícara de café" width="600" height="450" loading="lazy" style="aspect-ratio:1/1;object-fit:cover"><img src="img/flow-empada.jpg" alt="Empada dourada com café" width="600" height="600" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="fr"><div class="w">
+ <p data-palavras>Café, choux e bolo no Centro de Mogi das Cruzes.</p>
+ <small>Nota 4,7 em 463 avaliações no Google</small>
+</div></section>
+
+<section class="gal"><div class="w">
+ <h2>Na mesa e na vitrine</h2>
+ <div class="g">
+  <div class="l"><img src="img/g4.jpg" alt="Mesa com café, choux de pistache e sobremesa no copo" loading="lazy" width="900" height="1200"></div>
+  <div><img src="img/g3.jpg" alt="Vitrine com choux de creme e morango" loading="lazy" width="900" height="1200"></div>
+  <div><img src="img/g2.jpg" alt="Empada e xícara de café na mesa de madeira" loading="lazy" width="900" height="1200"></div>
+  <div class="l"><img src="img/g5.jpg" alt="Choux com chantilly e raspas de chocolate" loading="lazy" width="900" height="1200"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="rot">No Google</p>
+ <h2>Quem deu 5 estrelas</h2>
+ <div class="g">
+  <figure><div class="st">★★★★★</div><blockquote>Hoje conheci o Mainiti Café e amei. Foi aniversário da minha irmã e fomos comer bolo. Todos maravilhosos, bolo, mil folhas no pote, choux cream, bom bom de matcha, café. Os doces são feitos com ingredientes de qualidade, não são tão doces, perfeitos. Quando for para Mogi novamente, irei, com certeza!</blockquote><figcaption>Mayumi, no Google</figcaption></figure>
+  <figure><div class="st">★★★★★</div><blockquote>Local mto agradável, bem movimentado mas havia mesa disponível na hora que fui. Pedi um choux de amarena e uma bebida de matcha com morango. Gostei bstt, o meu choux foi feito na hora por isso estava bem fresquinho, voltarei.</blockquote><figcaption>Lilipopis, no Google</figcaption></figure>
+  <figure><div class="st">★★★★★</div><blockquote>Ambiente super agradável com ótimas opções no cardápio, capuccino italiano maravilhoso, café de excelente qualidade, a empada de frango muito boa, com um frango macio e bem temperado. O Choux transicional é bem equilibrado, a massa é bem leve e crocante, e ao contrário de outras cafeterias que já fui, o protagonista é 95% o recheio, a massa é bem fininha, e tem muito creme.</blockquote><figcaption>Dayane A., no Google</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="ped"><div class="w">
+ <p class="rot" style="color:var(--mor)">Monte o pedido</p>
+ <h2>Escolha e a mensagem se escreve sozinha</h2>
+ <form data-pedido="5511933686324" data-oi="Oi, Mainiti Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="choux" checked>choux</label><label><input type="checkbox" value="bolo de morango">bolo de morango</label><label><input type="checkbox" value="empada de frango">empada de frango</label><label><input type="checkbox" value="café">café</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Mainiti Café! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5511933686324" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w">
+ <h2>Dúvidas</h2>
+ <div class="l">
+  <details><summary>Como faço o pedido?</summary><p>Escolha os itens no formulário acima e envie. A conversa abre no WhatsApp da casa com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores e o que tem hoje a casa passa na conversa.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Que horas abre?</summary><p>De segunda a sábado, das 10h às 18h. Domingo, das 10h às 16h.</p></details>
+  <details><summary>Como chego?</summary><p>Rua Júlio Prestes, 254, Centro, Mogi das Cruzes. Procure a placa branca com a xícara.</p></details>
+ </div>
+</div></section>
+
+<footer class="hor"><div class="w">
+ <div>
+  <p class="rot">Horário</p>
+  <h2>Quando vir</h2>
+  <dl><dt>Segunda a sábado</dt><dd>10h às 18h</dd><dt>Domingo</dt><dd>10h às 16h</dd></dl>
+ </div>
+ <div>
+  <p class="rot">Endereço</p>
+  <address>Mainiti Café<br>R. Júlio Prestes, 254 · Centro<br>Mogi das Cruzes · SP, 08780-110</address>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a data-btn class="btn" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a><a data-btn class="btn v" href="https://maps.google.com/?cid=10751098997376300926" target="_blank" rel="noopener">Abrir no mapa</a></div>
+ </div>
+</div></footer>
+<a data-btn class="btn fixo" id="fixo" href="https://wa.me/5511933686324?text=Oi%2C%20Mainiti%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
